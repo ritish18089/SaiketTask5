@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">FocusFlow</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_planner">Planner</string>
+    <string name="daily_planner">Daily Planner</string>
+    <string name="nav_history">History</string>
+    <string name="history_cleared">History cleared</string>
+    <string name="filter_history">Filter History</string>
+    <string name="all">All</string>
+    <string name="newest">Newest</string>
+    <string name="oldest">Oldest</string>
+    <string name="nav_statistics">Statistics</string>
+    <string name="daily_focus_hours">Daily Focus Hours</string>
+    <string name="weekly">Weekly</string>
+    <string name="monthly">Monthly</string>
+    <string name="activities_completed">Activities Completed</string>
+    <string name="completion_rate">Completion Rate</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="appearance">Appearance</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="notifications_alerts">Notifications &amp; Alerts</string>
+    <string name="show_notifications">Show Notifications</string>
+    <string name="alert_sound">Alert Sound</string>
+    <string name="vibration">Vibration</string>
+    <string name="about_app">About App</string>
+    <string name="help_feedback">Help &amp; Feedback</string>
+    <string name="help_center">Help Center</string>
+    <string name="send_feedback">Send Feedback</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_conditions">Terms &amp; Conditions</string>
+    <string name="version">Version</string>
+    <string name="developer">Developer</string>
+    <string name="contact_email">Contact Email</string>
+    <string name="still_need_help">Still need help?</string>
+    <string name="contact_us">Contact Us</string>
+
+    <!-- Help Center FAQs -->
+    <string name="faq_title">Frequently Asked Questions</string>
+    <string name="faq_create_activity_q">How to create an activity?</string>
+    <string name="faq_create_activity_a">Go to the Planner tab and click the \u002B button to add a new activity.</string>
+    <string name="faq_start_focus_q">How to start focus?</string>
+    <string name="faq_start_focus_a">Select an activity from the Planner and then tap \'Start\' on the Home screen.</string>
+    <string name="faq_use_timer_q">How to use the timer?</string>
+    <string name="faq_use_timer_a">The timer automatically loads your active activity. You can pause, resume, or stop it anytime.</string>
+    <string name="faq_use_stopwatch_q">How to use the stopwatch?</string>
+    <string name="faq_use_stopwatch_a">Navigate to the Home screen and scroll down to the Stopwatch section.</string>
+    <string name="faq_notifications_q">How notifications work?</string>
+    <string name="faq_notifications_a">Notifications keep you updated on your focus session even when the app is in the background.</string>
+    <string name="faq_statistics_q">How statistics work?</string>
+    <string name="faq_statistics_a">The Statistics tab shows your daily and weekly focus time to help you track progress.</string>
+    <string name="faq_enable_dark_mode_q">How to enable Dark Mode?</string>
+    <string name="faq_enable_dark_mode_a">Go to Settings \u2192 Appearance and toggle the Dark Mode switch.</string>
+
+    <!-- Home -->
+    <string name="current_activity">Current Activity</string>
+    <string name="no_active_activity">No Active Activity</string>
+    <string name="select_from_planner">Select from Planner</string>
+    <string name="idle">Idle</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="stop">Stop</string>
+    <string name="reset">Reset</string>
+    <string name="set_timer">Set Timer</string>
+    <string name="stopwatch">Stopwatch</string>
+    <string name="lap">Lap</string>
+    <string name="summary">Summary</string>
+    <string name="focus_time">Focus Time</string>
+    <string name="completed">Completed</string>
+    <string name="pending">Pending</string>
+    <string name="running">Running</string>
+
+    <!-- Planner -->
+    <string name="search_activities">Search activities...</string>
+    <string name="add_activity">Add Activity</string>
+    <string name="edit_activity">Edit Activity</string>
+    <string name="activity_name">Activity Name</string>
+    <string name="category">Category</string>
+    <string name="hours">Hours</string>
+    <string name="minutes">Minutes</string>
+    <string name="seconds">Seconds</string>
+    <string name="notes_optional">Notes (Optional)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Notifications -->
+    <string name="notif_loaded_title">Focus Activity Loaded</string>
+    <string name="notif_loaded_text">Tap Start on the Home Screen to begin your focus session.</string>
+    <string name="notif_completed_title">Focus Session Completed</string>
+    <string name="notif_completed_text">Great job! You successfully completed %1$s.</string>
+    <string name="notif_stopped_title">Focus Session Stopped</string>
+    <string name="notif_stopped_text">%1$s has been stopped.</string>
+
+    <!-- Other -->
+    <string name="about_focusflow">FocusFlow – Smart Productivity Timer</string>
+    <string name="about_description">A professional productivity app to help you stay focused and achieve your goals.</string>
+    <string name="developer_name">Ritish K</string>
+    <string name="support_email">ritish1808@gmail.com</string>
+
+    <string name="duration_1min">1 Minute</string>
+    <string name="duration_5min">5 Minutes</string>
+    <string name="duration_10min">10 Minutes</string>
+    <string name="duration_30min">30 Minutes</string>
+    <string name="custom">Custom</string>
+    <string name="select_duration">Select Duration</string>
+    <string name="custom_duration">Custom Duration</string>
+    <string name="set">Set</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="stopwatch_session">Stopwatch Session</string>
+
+    <string name="status_pending">Pending</string>
+    <string name="status_running">Running</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="status_completed">Completed</string>
+
+    <string name="cat_reading">📚 Reading</string>
+    <string name="cat_coding">💻 Coding</string>
+    <string name="cat_exercise">🏃 Exercise</string>
+    <string name="cat_gaming">🎮 Playing</string>
+    <string name="cat_sleep">😴 Sleep</string>
+    <string name="cat_study">📖 Study</string>
+    <string name="cat_meeting">🤝 Meeting</string>
+    <string name="cat_custom">📚 Custom</string>
+    <string name="remaining">Remaining</string>
+</resources>
