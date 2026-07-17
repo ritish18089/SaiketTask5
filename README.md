@@ -103,47 +103,47 @@ The architecture of FocusFlow follows a modular design, where each module is res
 <img src="https://github.com/ritish18089/SaiketTask5/blob/main/focusa.png"  height="1000px" width="1000px" >
 
 ## 🎯  Application Work Flow
-<img src="https://github.com/ritish18089/SaiketTask3/blob/main/sawer.png" height="1000px" width="1000px" >
+<img src="https://github.com/ritish18089/SaiketTask5/blob/main/erftg.png" height="1000px" width="1000px" >
 
 ## 🧪 Testing Strategy
 ### Functional Testing
-- Contact retrieval
-- Add/Edit/Delete contacts
-- Search functionality
-- Favorites management
-- Call history retrieval
-- Block/Unblock contacts
-- Theme switching
-- Language switching
-- Share contacts
-- Dial pad functionality
+- Timer Start, Stop, Reset
+- Stopwatch Operations
+- Activity Creation
+- Activity Editing
+- Activity Deletion
+- History Storage
+- Statistics Calculation
+- Notifications
+- Settings
 
 ### UI Testing
-- Responsive layouts
-- Navigation testing
-- Material Design consistency
-- Dark/Light theme validation
-
-### Permission Testing
-- READ_CONTACTS
-- WRITE_CONTACTS
-- CALL_PHONE
-- READ_CALL_LOG
-- WRITE_CALL_LOG
-- CAMERA
-- READ_MEDIA_IMAGES
+- Material Design Consistency
+- Responsive Layout
+- Button Alignment
+- Navigation Flow
+- Status Bar Handling
+- Bottom Navigation
+- Performance Testing
+- Timer Accuracy
+- Memory Usage
+- Notification Performance
+- Screen Rotation Handling
 
 ### Compatibility Testing
-- Android 8.0+
-- Multiple screen sizes
-- Portrait orientation
+- Android 10+
+- Android 11
+- Android 12
+- Android 13
+- Android 14
+- Android 15
 
-### Performance Testing
-- Contact loading speed
-- Search response
-- Smooth scrolling
-- Memory usage
-- App startup time
+### User Acceptance Testing
+- Activity Planning
+- Focus Sessions
+- Timer Notifications
+- Stopwatch Accuracy
+- History Tracking
 
 ## 📸 Screenshots
 ### Splash Screen
