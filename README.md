@@ -1,4 +1,4 @@
-# FocusFlow - ⏳ Every second counts.
+# FocusFlow - ⏳ Smart Productivity Timer
 A brief description of what this project does and who it's for.
 
 ## 🌟 Overview
