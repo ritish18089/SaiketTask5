@@ -194,21 +194,25 @@ The architecture of FocusFlow follows a modular design, where each module is res
 
 ## ⚙ Installation
 ### Prerequisites
-- Android Studio Hedgehog or newer
-- Android SDK 24+
-- JDK 17 or higher
-- Android Device or Emulator
+- Android Studio Hedgehog or later
+- JDK 17 or above
+- Android SDK 35
+- Gradle 8+
+- Android Device or Emulator (Android 10+)
 
 ### Steps
-- **Clone the repository:** git clone https://github.com/ritish18089/SaiketTask3.git
+- Clone the repository: git clone https://github.com/ritish18089/SaiketTask5.git
 - Open the project in Android Studio.
 - Sync Gradle dependencies.
-- Connect an Android device or start an emulator.
-- **Build the project:** Build > Make Project
-- **Run the application:** Run > Run 'app'
-- **Grant the required permissions:** Contacts,Phone,Call Logs,Camera (for profile photo),Photos/Gallery
-- Start using Smart Contacts to manage contacts, calls, favorites, and settings efficiently.
+- Build the project: Build > Make Project
+- Run the application on an emulator or physical Android device.
+
+### Minimum Requirements
+- Android Version: Android 10 (API 29) or above
+- RAM: 2 GB minimum
+- Storage: 50 MB free space
+-Internet: Not required (except for feedback email functionality)
 
 ## 📱Download APK
-Click below to download the latest version of SmartContacts
-[APK File](https://github.com/ritish18089/SaiketTask3/releases/download/v1.0.0/SmartContacts.apk)
+Click below to download the latest version of FocusFlow
+[APK File](https://github.com/ritish18089/SaiketTask5/releases/download/v1.0.0/FocusFlow.apk)
