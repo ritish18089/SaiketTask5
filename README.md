@@ -89,13 +89,18 @@ FocusFlow is a modern Android productivity application developed to help users m
 - **Supported Android Version:** Android 10 (API 29) and above
 
 ## 📂 Architecture
-The application follows the MVVM (Model–View–ViewModel) architecture to separate UI, business logic, and data handling.
-### Layers
-- **Presentation Layer:** Activities,Fragments,XML Layouts,Adapters
-- **ViewModel Layer:** Business Logic,Search Logic,Language Management,Theme Management
-- **Repository Layer:** Contacts Repository,Call History Repository,Favorites Repository
-- **Android Framework:** Contacts Provider,Call Log Provider,SharedPreferences,Intents,MediaStore
-<img src="https://github.com/ritish18089/SaiketTask3/blob/main/smaw.png"  height="1000px" width="1000px" >
+The architecture of FocusFlow follows a modular design, where each module is responsible for a specific functionality. This approach improves maintainability, scalability, and code organization.
+- **Splash Screen:** The Splash Screen is the entry point of the application. It displays the app logo and name for a few seconds while initializing the application before navigating to the Home Screen.
+- **Home Screen:** The Home Screen serves as the central dashboard of the application. From here, users can access the Countdown Timer, Stopwatch, Daily Planner, and Statistics modules. It acts as the main navigation hub and displays the currently selected focus activity.
+- **Timer Module:** The Timer Module provides a countdown timer for focus sessions. Users can set custom durations, start, stop, and reset the timer. A circular progress indicator visually represents the remaining time, and the timer updates every second until completion.
+- **Stopwatch Module:** The Stopwatch Module is designed to measure elapsed time. It supports start, stop, reset, and lap recording, making it useful for tracking activities that do not require a predefined duration.
+- **Planner Module:** The Planner Module allows users to create, edit, delete, and manage daily activities. Users can assign custom durations to each activity and start a focus session, which loads the selected activity into the Home Screen timer.
+- **Statistics Module:** The Statistics Module provides productivity insights by displaying total activities, completed activities, pending activities, daily focus time, and overall productivity summaries. This helps users monitor and improve their daily performance.
+- **Local Data Storage (SharedPreferences):** The application uses SharedPreferences as local storage to save user preferences and application data, such as planner activities, timer state, history, statistics, and settings. This ensures that important information is retained even after the app is closed and reopened.
+- **History Screen:** The History Screen stores records of completed and stopped activities. Users can search previous sessions, view activity details, and clear history whenever needed.
+- **Settings Screen:** The Settings Screen enables users to customize the application by managing dark mode, notifications, alert sounds, vibration, and accessing the About App, Help Center, Privacy Policy, and Terms & Conditions pages.
+- **Notification System:** The Notification System manages foreground notifications during active focus sessions and alerts users when a timer is completed. It also supports notification sounds and vibration based on user preferences, ensuring users remain informed even when the app is running in the background.
+<img src="https://github.com/ritish18089/SaiketTask5/blob/main/focusa.png"  height="1000px" width="1000px" >
 
 ## 🎯  Application Work Flow
 <img src="https://github.com/ritish18089/SaiketTask3/blob/main/sawer.png" height="1000px" width="1000px" >
