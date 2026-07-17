@@ -70,28 +70,23 @@ FocusFlow is a modern Android productivity application developed to help users m
 - Modern Interface
 
 ## 🛠 Technology Stack
-- **Programming Language:** Java 
+- **Programming Language:** Java
 - **Development Environment (IDE):** Android Studio
-- **User Interface:** XML (Material Design 3)
-- **Architecture Pattern:** MVVM (Model–View–ViewModel)
-- **Database:** Android Contacts Provider (ContactsContract)
-- **Call Log Management:** Android CallLog API
-- **Local Storage:** SharedPreferences
-- **Image Handling:** MediaStore API
-- **Permissions:** Android Runtime Permissions
-- **Intents:** Android Implicit & Explicit Intents
-- **RecyclerView:** Display Contacts, Favorites, and Call History
+- **User Interface:** XML with Material Design 3 Components
+- **Application Architecture:** MVVM-inspired Architecture
+- **Local Data Storage:** SharedPreferences
+- **Timer Implementation:** CountDownTimer API
+- **Stopwatch Implementation:** Handler and SystemClock
 - **Navigation:** Bottom Navigation View
-- **UI Components:** Material Design 3 Components
-- **Localization:** Android Resource Localization (strings.xml)
-- **Theme Management:** AppCompatDelegate (Light/Dark Mode)
-- **App Language Management:** Locale & Configuration APIs
-- **Version Control:** Git & GitHub
+- **List Management:** RecyclerView
+- **Background Processing:** Foreground Service
+- **Notifications:** NotificationManager & Notification Channels
+- **Layouts:** ConstraintLayout and LinearLayout
+- **Icons:** Material Icons
 - **Build System:** Gradle
-- **Minimum SDK:** Android API 24 (Android 7.0 Nougat)
-- **Target SDK:** Latest Android SDK (API 35/36 as configured)
-- **Testing:** Manual Functional Testing & UI Testing
-- **Operating System:** Android
+- **Version Control:** Git
+- **Repository Hosting:** GitHub
+- **Supported Android Version:** Android 10 (API 29) and above
 
 ## 📂 Architecture
 The application follows the MVVM (Model–View–ViewModel) architecture to separate UI, business logic, and data handling.
