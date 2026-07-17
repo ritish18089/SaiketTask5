@@ -147,52 +147,51 @@ The architecture of FocusFlow follows a modular design, where each module is res
 
 ## 📸 Screenshots
 ### Splash Screen
-<p align="center"><img src="https://github.com/ritish18089/SaiketTask3/blob/main/1.jpeg"  height="500px"></p>
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask5/blob/main/1.jpeg"  height="500px"></p>
 
-### Home Screen (Contacts)
-<p align="center"><img src="https://github.com/ritish18089/SaiketTask3/blob/main/2.jpeg"  height="500px"></p>
+### Home Screen
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask5/blob/main/2.jpeg"  height="500px"></p>
 
-### Favorites Screen
-<p align="center"><img src="https://github.com/ritish18089/SaiketTask3/blob/main/3.jpeg"  height="500px"></p>
+### Countdown Timer Running
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask5/blob/main/3.jpeg"  height="500px"></p>
 
-### Call History Screen
-<p align="center"><img src="https://github.com/ritish18089/SaiketTask3/blob/main/4.jpeg"  height="500px"></p>
+### Stopwatch Screen
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask5/blob/main/4.jpeg"  height="500px"></p>
 
-### Dial Pad
-<p align="center"><img src="https://github.com/ritish18089/SaiketTask3/blob/main/5.jpeg"  height="500px"></p>
+### Daily Planner
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask5/blob/main/5.jpeg"  height="500px"></p>
 
-### Contact Details
-<p align="center"><img src="https://github.com/ritish18089/SaiketTask3/blob/main/6.jpeg"  height="500px"></p>
+### Add Activity Dialog
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask5/blob/main/6.jpeg"  height="500px"></p>
 
-### Edit Contact
-<p align="center"><img src="https://github.com/ritish18089/SaiketTask3/blob/main/7.jpeg"  height="500px"></p>
+### History Screen
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask5/blob/main/7.jpeg"  height="500px"></p>
 
-### Add Contact
-<p align="center"><img src="https://github.com/ritish18089/SaiketTask3/blob/main/8.jpeg"  height="500px"></p>
+### Statistics Screen
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask5/blob/main/8.jpeg"  height="500px"></p>
 
-### Settings
-<p align="center"><img src="https://github.com/ritish18089/SaiketTask3/blob/main/9.jpeg"  height="500px"></p>
-
-### Blocked Numbers
-<p align="center"><img src="https://github.com/ritish18089/SaiketTask3/blob/main/10.jpeg"  height="500px"></p>
-
-### AI Spam Detection
-<p align="center"><img src="https://github.com/ritish18089/SaiketTask3/blob/main/11.jpeg"  height="500px"></p>
-
-### Theme Selection
-<p align="center"><img src="https://github.com/ritish18089/SaiketTask3/blob/main/12.jpeg"  height="500px"></p>
-
-### App Language Selection
-<p align="center"><img src="https://github.com/ritish18089/SaiketTask3/blob/main/13.jpeg"  height="500px"></p>
+### Settings Screen
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask5/blob/main/9.jpeg"  height="500px"></p>
 
 ### About App
-<p align="center"><img src="https://github.com/ritish18089/SaiketTask3/blob/main/14.jpeg"  height="500px"></p>
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask5/blob/main/10.jpeg"  height="500px"></p>
 
-### Help & Feedback
-<p align="center"><img src="https://github.com/ritish18089/SaiketTask3/blob/main/15.jpeg"  height="500px"></p>
+### Help Center
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask5/blob/main/11.jpeg"  height="500px"></p>
 
+### Privacy Policy
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask5/blob/main/12.jpeg"  height="500px"></p>
 
-## ⚙ Installation
+### Terms & Conditions
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask5/blob/main/13.jpeg"  height="500px"></p>
+
+### Notification (Running Timer)
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask5/blob/main/14.jpeg"  height="500px"></p>
+
+### Timer Completion Notification
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask5/blob/main/15.jpeg"  height="500px"></p>
+
+## ⚙ Installationw
 ### Prerequisites
 - Android Studio Hedgehog or later
 - JDK 17 or above
